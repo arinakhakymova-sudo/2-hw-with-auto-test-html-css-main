@@ -1,82 +1,164 @@
 * {
+    padding: 0px;
+	margin: 0px;
+	box-sizing: border-box;
     /* Свойства для сброса начальных стилей элементов */
 }
 
-body {}
+body {
+    font-family: 'Inter', sans-serif;
+    color: #303030;
+}
 
 header {
+    background-color: #2965f1;
+    width: 1440px;
+    height: 70px;
     /* Стили для хедера */
 }
 
 header span {
+    font-weight: 700;
+    font-size: 20px;
+    color: #fff;
+    padding: 23px 0px;
+    display: inline-block;
     /* Стили для текста в хедере IT-INCUBATOR */
 }
 
 .main-section {
+    padding: 60px 0px;
+    background-color: #fafaff;
+    min-height: 100vh;
     /* Стили для первой секции */
 }
 
 .main-title {
+    font-weight: 700;
+    font-size: 48px;
+    color: #303030;
+    margin-bottom: 20px;
     /* Стили для заголовка в первой секции */
 }
 
 .main-text {
+    font-weight: 400;
+    font-size: 18px;
+    color: #303030;
     /* Стили для текста в первой секции */
 }
 
 .main-image {
+    max-width: 715px;
     /* Стили для изображения в первой секции */
 }
 
 
 .about-section {
+    background-color: #fff;
+    padding: 100px 0 ;
     /* Стили для второй секции */
 }
 
 select {
+    border: 1px solid rgba(48, 48, 48, 0.3);
+    border-radius: 5px;
+    width: 150px;
+    height: 36px;
+    background: url(./assets/ep_arrow-down.svg) no-repeat right 12px top 50%;
+    appearance: none;
+    font-weight: 400;
+    font-size: 16px;
+    color: #303030;
     /* Стили для выпадающего списка */
 }
 
 .section-title {
+    font-weight: 700;
+    font-size: 24px;
+    color: #303030;
+    margin-bottom: 25px;
     /* Стили для заголовков во второй секции */
 }
 
 .frameworks-list {
+    list-style-image: url(./assets/solar_map-arrow-up-bold.svg);
+    padding-left: 20px;
+    font-weight: 400;
+    font-size: 16px;
+    color: #303030;
     /* Стили для маркированного списка во второй секции */
 }
 
 .books-list {
+    padding-left: 20px;
+    font-weight: 400;
+    font-size: 16px;
+    color: #303030;
     /* Стили для нумерованного списка во второй секции */
 }
 
-.label {
+.label { 
+    font-weight: 400;
+    font-size: 16px;
+    color: #303030;
     /* Стили для подписей чекбоксов */
 }
 
 .text-field {
+    border: 1px solid rgba(48, 48, 48, 0.3);
+    border-radius: 5px;
+    width: 330px;
+    height: 36px;
     /* Стили для односточного поля ввода текста */
 }
 
 .btn {
+    border-radius: 5px;
+    width: 125px;
+    height: 36px;
+    background-color: #2965f1;
+    font-weight: 700;
+    font-size: 14px;
+    color: #fff;
+    border: none;
     /* Стили для кнопки */
 }
 
 .line {
+    border: 1px solid rgba(48, 48, 48, 0.3);
+    width: 100%;
+    margin-bottom: 60px;
+    margin-top: 60px;
     /* Стили для линии */
 }
 
 table {
+    border-collapse: collapse;
+    border: 1px solid #95a1bb;
+    margin-bottom: 100px;
     /* Стили для таблицы */
 }
 
-th, td {
+th, td { 
+    color: #303030;
+    text-align: center;
+    font-size: 14px;
+    padding: 12px 15px;
     /* Стили для ячеек таблицы */
 }
 
 footer {
+    background-color: rgba(163, 167, 255, 0.3);
+    width: 1440px;
+    height: 70px; 
+    padding: 26px 0;
     /* Стили для футера */
 }
 
 .footer-link {
+    font-weight: 400;
+    font-size: 14px;
+    color: #2965f1;
     /* Стили для футера */
 }
